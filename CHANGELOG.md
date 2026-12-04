@@ -21,3 +21,4 @@ Repository foundation and validation tooling are being prepared. There is no rel
 ### Changed
 
 - The open Dependabot updates are adopted: the development lock moves griffelib to 2.4.1, mkdocs-material to 9.8.1, mkdocstrings to 1.0.8, mkdocstrings-python to 2.0.11, types-markdown to 3.11.3.20261108, types-pyyaml to 6.0.12.20261113 and zizmor to 1.32.0; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
+- The open Dependabot updates are adopted: the development lock moves mkdocs-material to 9.8.2, types-markdown to 3.11.4.20261128, types-pyyaml to 6.0.12.20261122 and zizmor to 1.33.1. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
