@@ -10,7 +10,7 @@
 # Development-only tools: static quality, real CLI tests, strict rendering,
 # licensing, dependency security and source inventories. No domain dependencies.
 bandit==1.9.4
-coverage==7.16.2
+coverage==7.18.0
 cyclonedx-bom==7.5.0
 jsonschema==4.26.0
 markdown==3.11
@@ -18,15 +18,15 @@ mkdocs==1.6.1
 mkdocs-material==9.8.2
 mkdocstrings-python==2.0.11
 mypy==1.20.2
-packaging==26.3
+packaging==26.4
 pip-audit==2.10.1
-pre-commit==4.6.2
+pre-commit==4.7.0
 pytest==9.1.1
 pytest-cov==7.1.0
 PyYAML==6.0.3
-reuse==6.2.0
+reuse==6.3.0
 ruff==0.16.10
-types-jsonschema==4.26.0.20260518
+types-jsonschema==4.26.0.20261006
 types-Markdown==3.11.4.20261128
 types-PyYAML==6.0.12.20261122
 uv==0.13.4
