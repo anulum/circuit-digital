@@ -20,6 +20,7 @@ CIRCUIT-DIGITAL — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/circuit-digital)](https://api.reuse.software/info/github.com/anulum/circuit-digital)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17579/badge)](https://www.bestpractices.dev/projects/17579)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24983722.svg)](https://doi.org/10.5281/zenodo.24983722)
 
 Circuit Digital is being built to execute register-transfer-level elaboration, dual-simulator verification, unbounded and bounded formal checks, hardware security verification, logic synthesis, scan and JTAG design-for-test insertion, first-silicon survivability checks and signed boot-ROM or firmware bindings — completely deterministically without requiring AI. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed RTL synthesis runner, formal verification harness, DFT generator, firmware binder or qualified record schema.
 
@@ -92,7 +93,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
 ## Licence
