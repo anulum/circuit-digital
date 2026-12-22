@@ -13,6 +13,7 @@ CIRCUIT-DIGITAL — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -28,12 +29,14 @@ CIRCUIT-DIGITAL — repository foundation
 4. **Migration of generic AXI, FIFO and AER digital cores** from SC-NeuroCore under split gates.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - admitting any unread-licence tool;
 - production firmware root-of-trust key signing;
 - public activation and release.

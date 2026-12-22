@@ -31,6 +31,7 @@ Circuit Digital is part of the **SC Neuromorphic Computing Systems** group (SC-N
 </p>
 
 **What does not exist yet:**
+
 - an RTL synthesis, formal-equivalence, DFT or firmware-binding runner;
 - a registered runtime record schema;
 - any migrated AXI, FIFO or address-event-representation HDL core in this checkout.
@@ -66,6 +67,7 @@ Circuit Digital is part of the **SC Neuromorphic Computing Systems** group (SC-N
 **Capability registration and handoffs:** Registers the digital tool profile manifest with Circuit Core, feeds formal/synthesis netlists and firmware bindings to Circuit Physical, Circuit Prototyping, Circuit Lab, Circuit Manufacturing, Circuit Acceptance, SNN Divergence Harness and Deploy Pack, and receives generic AXI, FIFO and AER HDL cores split from SC-NeuroCore.
 
 **Explicit non-claims and operating boundaries:**
+
 - Every digital design and verification step completes without machine learning via deterministic tools (`Yosys`, `SymbiYosys`, `Verilator`, `Icarus Verilog`) or deterministic generators and high-level synthesis (`XLS`, `CIRCT`).
 - Bounded model checking is never reported as full equivalence: `equivalent` requires an unbounded proof.
 - Tools whose licences have not yet been read and admitted (such as `Cascade` or unreviewed commercial EDA suites) are neither installed nor executed.
@@ -73,6 +75,7 @@ Circuit Digital is part of the **SC Neuromorphic Computing Systems** group (SC-N
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -93,6 +96,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
@@ -126,6 +130,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

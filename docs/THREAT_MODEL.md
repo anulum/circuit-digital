@@ -23,12 +23,14 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - RTL, SystemVerilog assertions and HLS sources;
 - register-map descriptors and firmware binaries;
 - scan/JTAG configurations and stimulus vectors;
 - prototype state snapshots.
 
 They grant no authority to:
+
 - install or invoke an unread-licence tool;
 - relabel a bounded check as an unbounded equivalence proof;
 - downgrade secret-bearing register or trace classifications;

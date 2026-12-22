@@ -17,6 +17,7 @@ First-silicon bring-up fails as often from unverified boot ROMs, missing PLL/res
 ## Decision
 
 **What Circuit Digital owns:**
+
 - digital operation;
 - digital result;
 - scan and jtag dft manifest;
@@ -43,6 +44,7 @@ First-silicon bring-up fails as often from unverified boot ROMs, missing PLL/res
 **What it cannot qualify:** unimplemented schemas, solvers, hardware or sign-off verdicts.
 
 **Architectural consequences:**
+
 - Circuit Digital owns RTL/HLS operations, proof-mode-qualified formal results, scan/JTAG survivability manifests, reference vector traces and boot-ROM/firmware bindings together;
 - every operation runs deterministically without AI on open toolchains (`Yosys`, `SymbiYosys`, `Verilator`, `XLS`, `CIRCT`);
 - physical place-and-route and FPGA board conversion stay separated in Circuit Physical and Circuit Prototyping.
