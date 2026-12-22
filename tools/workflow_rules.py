@@ -12,7 +12,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path
 
-PROVENANCE_SHA256 = "72dac16d54ae9e32e9b4df01be5c0355b6cf572f8be10f98cb002bcd6f4163e7"
+PROVENANCE_SHA256 = "a3c5786d6de408584a3b3c1454a7377366a6cb29e5bdf9804c6d16406043f074"
 ROLES = {
     "ci.yml": "correctness",
     "pre-commit.yml": "hook-parity",
@@ -66,6 +66,9 @@ PAGES_JOB: dict[str, object] = {
         {"name": "Deploy the validated documentation", "id": "deployment", "uses": DEPLOY_PAGES},
     ],
 }
+#: Unchanged third-party files, pinned by the source check. They are no source of this repository, so they select no
+#: language for the code analysis.
+VENDORED_FILES = frozenset({"vendor/axe-core-4.14.1/axe.min.js"})
 SCORECARD = (
     "docker://ghcr.io/ossf/scorecard-action@sha256:"
     "7a62770a1e88f3bcaed20cbf9a57206c6531eb77653e415ca3c3c6e8d140877b"
@@ -107,7 +110,12 @@ APPROVED_OPERATIONS: dict[str, list[tuple[str, str]]] = {
         ("uses", "github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c"),
         ("uses", "github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c"),
     ],
-    "docs.yml": [*BASE_OPERATIONS, ("run", "make docs"), ("uses", UPLOAD_PAGES)],
+    "docs.yml": [
+        *BASE_OPERATIONS,
+        ("run", "make docs"),
+        ("run", "make accessibility"),
+        ("uses", UPLOAD_PAGES),
+    ],
     "pre-commit.yml": [*BASE_OPERATIONS, ("run", "make native-tools"), ("run", "make hook-check")],
     "sbom.yml": [*BASE_OPERATIONS, ("run", "make native-tools"), ("run", "make sbom")],
     "scorecard.yml": [
@@ -393,7 +401,7 @@ def check_job_policy(name: str, job: object, *, aggregate: bool) -> list[Workflo
         required = {
             "ci.yml": {"make ci", "make native-tools"},
             "pre-commit.yml": {"make hook-check", "make native-tools"},
-            "docs.yml": {"make docs"},
+            "docs.yml": {"make docs", "make accessibility"},
             "security-audit.yml": {"make source-audit", "make native-tools"},
             "sbom.yml": {"make sbom", "make native-tools"},
             "codeql.yml": set(),
