@@ -24,7 +24,7 @@ LIFECYCLE = "public_repository"
 PUBLIC_REMOTE = "https://github.com/anulum/circuit-digital"
 PROFILE_SHA256 = "f453a70eae008c41f8d26a1f495ec3636f64739bcedb9caac0bdf8774300905c"
 STANDARD_SHA256 = "8421674a61444474447fad2f4d2bfc54dc5a1ea12ae988785e57dbcab385938c"
-LOCK_SHA256 = "ad616aecccb7895048b4e33d4619180a61608eccd1da239233b722005ba04903"
+LOCK_SHA256 = "8b1159a3ec66a78374d448551e566e2552e392cdabd86d663fc43f877a292a09"
 MAX_INPUT_BYTES = 1_048_576
 #: The five record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
